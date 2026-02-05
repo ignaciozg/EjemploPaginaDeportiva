@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportX - Tu Tienda Deportiva</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase" href="#">
+                <i class="fas fa-running me-2"></i>SportX
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item ms-3">
+                        <button class="btn btn-primary position-relative" id="cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">
+                                0
+                            </span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero-section d-flex align-items-center text-white text-center">
+        <div class="container animate__animated animate__fadeInDown">
+            <h1 class="display-3 fw-bold">Supera tus límites</h1>
+            <p class="lead mb-4">El mejor equipamiento deportivo para atletas de alto rendimiento.</p>
+            <a href="#productos" class="btn btn-primary btn-lg px-5 rounded-pill shadow">Ver Colección</a>
+        </div>
+    </header>
+
+    <section id="productos" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="fw-bold text-uppercase">Productos Destacados</h2>
+                <div class="divider mx-auto bg-primary"></div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4 reveal">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden position-relative">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Zapatillas Running">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-3">-20%</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Nike Air Zoom</h5>
+                            <p class="card-text text-muted">Running / Competición</p>
+                            <h4 class="text-primary fw-bold">$120.00</h4>
+                            <button class="btn btn-outline-dark w-100 mt-2 add-to-cart" onclick="addToCart(this)">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 reveal">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Pesas">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Set de Pesas Pro</h5>
+                            <p class="card-text text-muted">Fitness / Gimnasio</p>
+                            <h4 class="text-primary fw-bold">$85.00</h4>
+                            <button class="btn btn-outline-dark w-100 mt-2 add-to-cart" onclick="addToCart(this)">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 reveal">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1628779238951-be2c9f255915?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Balón Fútbol">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Balón Oficial UCL</h5>
+                            <p class="card-text text-muted">Fútbol / Profesional</p>
+                            <h4 class="text-primary fw-bold">$45.00</h4>
+                            <button class="btn btn-outline-dark w-100 mt-2 add-to-cart" onclick="addToCart(this)">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-5 text-white bg-dark">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md-4 reveal">
+                    <div class="p-4 border border-secondary rounded hover-effect">
+                        <i class="fas fa-shipping-fast fa-3x text-primary mb-3"></i>
+                        <h4>Envío Rápido</h4>
+                        <p class="text-muted">Recibe tus productos en 24/48 horas en todo el país.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="p-4 border border-secondary rounded hover-effect">
+                        <i class="fas fa-undo fa-3x text-primary mb-3"></i>
+                        <h4>Devolución Gratuita</h4>
+                        <p class="text-muted">Tienes 30 días para probar tu equipo sin compromiso.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="p-4 border border-secondary rounded hover-effect">
+                        <i class="fas fa-headset fa-3x text-primary mb-3"></i>
+                        <h4>Soporte 24/7</h4>
+                        <p class="text-muted">Expertos listos para ayudarte en cualquier momento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white py-4 text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2024 SportX. Todos los derechos reservados.</p>
+            <div class="mt-2">
+                <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cartToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header bg-success text-white">
+                <strong class="me-auto">¡Éxito!</strong>
+                <small>Ahora mismo</small>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body">
+                Producto añadido al carrito correctamente.
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // 1. Lógica del Carrito
+        let cartCount = 0;
+        const badge = document.getElementById('cart-count');
+        
+        function addToCart(btn) {
+            // Animación del botón
+            btn.innerHTML = '<i class="fas fa-check"></i> Añadido';
+            btn.classList.remove('btn-outline-dark');
+            btn.classList.add('btn-success');
+            
+            // Incrementar contador
+            cartCount++;
+            badge.innerText = cartCount;
+            
+            // Animación "Bounce" en el icono del carrito
+            const cartBtn = document.getElementById('cart-btn');
+            cartBtn.classList.add('animate__animated', 'animate__rubberBand');
+            
+            // Mostrar Toast
+            const toastEl = document.getElementById('cartToast');
+            const toast = new bootstrap.Toast(toastEl);
+            toast.show();
+
+            // Resetear botón después de 2 segundos
+            setTimeout(() => {
+                btn.innerHTML = 'Añadir al Carrito';
+                btn.classList.remove('btn-success');
+                btn.classList.add('btn-outline-dark');
+                cartBtn.classList.remove('animate__animated', 'animate__rubberBand');
+            }, 2000);
+        }
+
+        // 2. Animación al hacer Scroll (Intersection Observer)
+        const revealElements = document.querySelectorAll(".reveal");
+
+        const revealOnScroll = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("active");
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach((el) => revealOnScroll.observe(el));
+    </script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+/* Configuración General */
+:root {
+    --primary-color: #0d6efd;
+    --dark-color: #212529;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    transition: background 0.3s ease;
+}
+
+/* Hero Section con Parallax Effect */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin-top: -70px; /* Para compensar el navbar sticky */
+}
+
+/* Separador de Títulos */
+.divider {
+    height: 4px;
+    width: 60px;
+    margin-top: 10px;
+    border-radius: 2px;
+}
+
+/* Tarjetas de Productos */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Efecto Zoom en imagen al pasar mouse */
+.product-card:hover .card-img-top {
+    transform: scale(1.1);
+}
+
+/* Servicios Hover */
+.hover-effect {
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.hover-effect:hover {
+    background: rgba(255,255,255,0.1);
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+/* --- ANIMACIONES DE SCROLL --- */
+/* Estado inicial invisible y desplazado hacia abajo */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+}
+
+/* Estado activo cuando JS detecta el scroll */
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
